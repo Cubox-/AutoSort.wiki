@@ -1,11 +1,3 @@
-### How to use AutoSort
-
-*   [Table of Contents](#)
-
-[X](https://dev.bukkit.org/projects/autosort/pages/how-to-use-auto-sort "Close Table of Contents")
-
-## Table of Contents
-
 **Usage:**
 
 *   Place an empty chest against a wall.
